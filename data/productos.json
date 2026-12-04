@@ -1,0 +1,38 @@
+[   
+   {
+       "id": 1,
+       "nombre": "Osito mielero",
+       "precio": 35000,
+       "img": "img/Osito.jpg"
+   },
+   {
+       "id": 2,
+       "nombre": "Budinera",
+       "precio": 45000,
+       "img": "img/Budinera.jpg"
+   },
+    {
+         "id": 3,
+         "nombre": "Caramelera",
+         "precio": 20000,
+         "img": "img/Carameleras.jpg"
+    },
+    {
+         "id": 4,
+         "nombre": "Casita porta velas",
+         "precio": 25000,
+         "img": "img/Casita.jpg"
+    },
+    {
+         "id": 5,
+         "nombre": "Posa cuchara",
+         "precio": 15000,
+         "img": "img/PosaCuchara.jpg"
+    },
+    {
+         "id": 6,
+         "nombre": "Tetera + Taza",
+         "precio": 45000,
+         "img": "img/Tetera.jpg"
+    }
+]

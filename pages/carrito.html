@@ -3,9 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet"
+        />
+        <link rel="stylesheet" href="../css/styles.css">
     <title>My Web Page</title>
 </head>
 <body>
-
+        <header>
+            <a href="../index.html">
+                <img src="../img/LogoOfika.png" alt="Logo Ofika.Home" width="100" height="100">
+            </a>
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="./contacto.html">Contacto</a></li>
+                    <li><a href="./carrito.html" class="carrito-icono" 
+                            >🛒<span id="contador-carrito"></span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+    <script src="../js/carrito.js" type="module"></script>
 </body>
+<main>
+    <h1>Carrito de Compras</h1>
+    <section id="contenedor-carrito" class="contenedor-tarjetas"></section>
+
+    <div id="acciones-carrito" class="acciones-carrito"> </div>
+
+    <section id="resumen-carrito"></section>
+
+</main>
+<footer>
+    <p>Talento Tech 2026 - Mazzella Natalia</p>
+    <nav>
+        <ul class="footer-list">
+            <li>
+              <img src="../img/LogoWhats.svg" alt="Logo whatsapp"/>
+              <img src="../img/LogoInst.svg" alt="Logo instagram"/>
+            </li>
+        </ul>
+    </nav>
+</footer>
 </html>

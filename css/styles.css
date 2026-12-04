@@ -122,6 +122,24 @@ footer .footer-list {
 }
 
 
+.btn-eliminar-carrito {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.btn-vaciar-carrito {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.btn-vaciar-carrito:hover {
+  border: none;
+  font-size: 1.6rem;
+  font-weight: bold;
+  padding: 1.6rem;
+  border-radius: 1rem;
+}
+
 /*HOME*/
 
 
@@ -174,4 +192,15 @@ footer .footer-list {
   width: 100%;
   height: 20rem;
   object-fit: cover;
+}
+
+
+.mensaje-carrito-vacio {
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.acciones-carrito {
+  margin-top: 2rem;
 }
